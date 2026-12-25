@@ -14,9 +14,9 @@
 
 | Project | Description | My Role |
 | :--- | :--- | :--- |
-| **Mayday** | OCR·LLM 기반 프리랜서 수입·지출 관리 서비스 | Backend & Infrastructure |
-| **AfterMe** | AI 기반 인수인계 문서 생성 및 업무 학습 서비스 | Backend |
-| **Nuvia** | 생육 기록과 환경 데이터를 관리하는 스마트팜 웹 앱 | Planning, UI/UX & Full-stack |
+| [**Mayday**](https://github.com/Hye-Hyun/mayday-backend) | OCR·LLM 기반 프리랜서 수입·지출 관리 서비스 | Backend & Infrastructure |
+| [**AfterMe**](https://github.com/SWU-likelion-BE/SWU-likelion-BE) | AI 기반 인수인계 문서 생성 및 업무 학습 서비스 | Backend |
+| [**Nuvia**](https://github.com/Hye-Hyun/Nuvia) | 생육 기록과 환경 데이터를 관리하는 스마트팜 웹 앱 | Planning, UI/UX & Full-stack |
 
 ↗ [프로젝트 상세 보기](https://hyehyun.vercel.app/)
 
